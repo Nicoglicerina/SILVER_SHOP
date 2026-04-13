@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@silver-shop/shared": ["packages/shared/src/index.ts"],
+      "@silver-shop/card-db": ["packages/card-db/src/index.ts"],
+      "@silver-shop/duel-engine": ["packages/duel-engine/src/index.ts"]
+    }
+  }
+}
+

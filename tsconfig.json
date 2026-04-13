@@ -1,0 +1,11 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  },
+  "include": [
+    "apps/duel-sim/src/**/*.ts",
+    "packages/*/src/**/*.ts"
+  ]
+}
+

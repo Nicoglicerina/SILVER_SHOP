@@ -1,0 +1,15 @@
+{
+  "name": "@silver-shop/duel-sim",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@silver-shop/card-db": "0.0.0",
+    "@silver-shop/duel-engine": "0.0.0",
+    "@silver-shop/shared": "0.0.0"
+  }
+}
+

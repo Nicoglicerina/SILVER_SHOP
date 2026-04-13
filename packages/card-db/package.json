@@ -1,0 +1,13 @@
+{
+  "name": "@silver-shop/card-db",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@silver-shop/shared": "0.0.0"
+  }
+}
+

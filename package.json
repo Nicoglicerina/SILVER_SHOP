@@ -1,0 +1,14 @@
+{
+  "name": "silver-shop",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "packages/shared",
+    "packages/card-db",
+    "packages/duel-engine"
+  ],
+  "scripts": {
+    "test": "node --experimental-transform-types --test --test-isolation=none packages/duel-engine/src/__tests__/create-duel.test.ts",
+    "test:duel-engine": "node --experimental-transform-types --test --test-isolation=none packages/duel-engine/src/__tests__/create-duel.test.ts"
+  }
+}
